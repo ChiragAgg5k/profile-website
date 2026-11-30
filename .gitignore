@@ -56,3 +56,6 @@ dist-ssr
 
 # Playwright MCP session artifacts (console logs, page snapshots)
 .playwright-mcp
+
+# Local drafts and research, not published
+notes/
