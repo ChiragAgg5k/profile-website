@@ -1,0 +1,52 @@
+# Mentoring at Teen-Turn
+
+Last Saturday I spent the day mentoring at Teen-Turn, and it was a lot of fun. I went in expecting to help with apps and code. I came out having talked about everything from project plans to homemade plastic.
+
+## The session
+
+Teen-Turn is a group that helps teenage girls get into science and tech. On Saturday, 28 November 2026, they brought about 50 secondary school students from Mayo, Galway, Clare, Limerick and Dublin to the University of Limerick for the final Project Squad super session of the year, hosted by UL's Immersive Software Engineering programme and the Computer Science department (CSIS). There were too many students for one lab, so they were split across two rooms, one much smaller than the other.
+
+There were three of us mentoring, all doing the MSc in Software Engineering, so I looked after about a third of the teams. It wasn't a class. Nobody stood at the front and taught. We walked around, asked each team to tell us about their project, and helped wherever they were stuck.
+
+[Teen-Turn posted photos from the day on X](https://x.com/TeenTurn/status/2126673858145263967).
+
+## What the teams were working on
+
+The night before, I spent an hour learning Thunkable, an app builder, because we'd been told that's what most students would be using. It turned out I didn't need it. Project Squad is about science fair projects, building up to SciFest and BT Young Scientist. App building comes later, in spring. So the teams weren't building apps that day. They were carrying on with projects they'd been working on for weeks, and those could be about anything.
+
+That was the best part. Every table was a different topic, and most of them had nothing to do with software.
+
+One team was making plastic that breaks down naturally, and had a desk full of green, homemade samples. Some were soft and stretchy, some hard enough to picture as a water bottle. They wanted to compare how stretchy each one was, but they'd been testing by pulling the strips by hand, and nobody pulls the same way twice. I suggested hanging the same weight from same-size strips and measuring how far each one stretched, so gravity does the pulling and the only thing that changes is the recipe. They liked it and could see how to use it in their project.
+
+## What mentoring actually looked like
+
+Most of the day was a lot simpler than I expected. I'd walk up to a table and ask two things: tell me about your project, and are you stuck anywhere?
+
+The second question is where I could actually help. Usually it wasn't about knowing their subject. I know nothing about plastics. It was about helping them break a big fuzzy problem into a smaller one they could test, which is something I do every day at work without thinking about it.
+
+## What I took away
+
+I was a bit thrown at first. I'd prepared for app builders, and here I was looking at science projects well outside my area. But it was fun exploring something completely new, and guiding them didn't need expertise in their field. It needed the general stuff you pick up over years of learning things: asking clear questions, changing one thing at a time, and being okay with not knowing the answer straight away.
+
+I think a lot of engineers don't mentor because they assume they're only useful when the problem is in their field. That Saturday showed me that's not true.
+
+## Why I signed up
+
+My lecturer, J.J. Collins, emailed our class a few days before, looking for mentors. I'd never heard of Teen-Turn. I said yes mostly out of curiosity.
+
+## What I'd do differently
+
+I'd read up on the programme, not just the email. Ten minutes on Teen-Turn's website would have told me what Project Squad was, and I'd have walked in expecting science projects, not apps.
+
+## How you can mentor too
+
+Teen-Turn is run by volunteers and supports girls all the way from Junior Cert to their first job. They run after-school sessions during the week (Project Squad in autumn, Technovation in spring), Saturday sessions, and week-long programmes during school holidays. You don't have to sign up for a whole term. You can come to one session or several, and Teen-Turn's own Garda-vetted staff are there at every event. If you keep coming after your first session, they'll ask you to get Garda vetted with them.
+
+- [Teen-Turn](https://teen-turn.com/)
+- [Volunteering opportunities for 2026-2027](https://teen-turn.com/wp-content/uploads/2026/09/2026-to-2027-Opportunities.pdf) (PDF)
+
+Thanks to J.J. and the CSIS team for organising the day, to Teen-Turn for bringing everyone to Limerick, and to every team that let me ask them questions all day.
+
+---
+
+_If you're thinking about mentoring with Teen-Turn and want to know what a session is actually like, hit me up on any of my socials :D_

@@ -30,5 +30,6 @@ Writing from chiragaggarwal.tech on platform engineering, MCP, Appwrite, and the
 - [My agent has two Playwrights](https://www.chiragaggarwal.tech/blog/my-agent-has-two-playwrights)
 - [Keeping track of your agent's work](https://www.chiragaggarwal.tech/blog/keeping-track-of-your-agents-work)
 - [A software factory is a circle](https://www.chiragaggarwal.tech/blog/a-software-factory-is-a-circle)
+- [Mentoring at Teen-Turn](https://www.chiragaggarwal.tech/blog/mentoring-at-teen-turn)
 
 Also available as [llms.txt](https://www.chiragaggarwal.tech/llms.txt) and [RSS](https://www.chiragaggarwal.tech/feed.xml).

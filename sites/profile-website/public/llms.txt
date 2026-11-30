@@ -43,3 +43,4 @@ This is the machine-readable index of https://www.chiragaggarwal.tech. Prefer th
 - [My agent has two Playwrights](https://www.chiragaggarwal.tech/blog/my-agent-has-two-playwrights.txt)
 - [Keeping track of your agent's work](https://www.chiragaggarwal.tech/blog/keeping-track-of-your-agents-work.txt)
 - [A software factory is a circle](https://www.chiragaggarwal.tech/blog/a-software-factory-is-a-circle.txt)
+- [Mentoring at Teen-Turn](https://www.chiragaggarwal.tech/blog/mentoring-at-teen-turn.txt)

@@ -1104,6 +1104,7 @@ const buildIrelandMarkup = () => ({
 const STATIC_OG = {
   "appwrite-mcp-vs-vercel-mcp": "appwrite-mcp-vs-vercel-mcp.png",
   "a-software-factory-is-a-circle": "a-software-factory-is-a-circle.png",
+  "mentoring-at-teen-turn": "mentoring-at-teen-turn.png",
 };
 
 const STATIC_OG_DIR = path.join(__dirname, "og-static");

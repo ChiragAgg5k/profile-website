@@ -244,6 +244,13 @@ const basePosts: BlogPost[] = [
     description:
       "Everyone says software factory now, and most mean an agent in a loop. A look at the word's 58-year history, and why I think a factory is a circle, not a line.",
   },
+  {
+    title: "Mentoring at Teen-Turn",
+    slug: "mentoring-at-teen-turn",
+    publishedAt: "2026-11-30",
+    description:
+      "What a day of mentoring teenage girls at a Teen-Turn science fair session at UL looked like, and why you don't need to know their subject to help.",
+  },
 ];
 
 export const posts = [...basePosts];
