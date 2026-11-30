@@ -282,7 +282,6 @@ function HomePage() {
                     description={project.description}
                     dates={project.dates}
                     tags={project.technologies}
-                    image={project.image}
                     links={project.links}
                   />
                 </BlurFade>
