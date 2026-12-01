@@ -42,15 +42,18 @@ const enqueueRender = <T,>(task: () => Promise<T>): Promise<T> => {
 type MermaidProps = {
   chart: string;
   caption?: string;
+  /** Rendered SVG height in px. Reserves the space while mermaid loads. */
+  height?: number;
 };
 
-export const Mermaid = ({ chart, caption }: MermaidProps) => {
+export const Mermaid = ({ chart, caption, height }: MermaidProps) => {
   const { resolvedTheme } = useTheme();
   const [svg, setSvg] = useState<string>("");
   const [failed, setFailed] = useState(false);
   const rawId = useId();
   const id = `mermaid-${rawId.replace(/[^a-zA-Z0-9]/g, "")}`;
   const ref = useRef<HTMLDivElement>(null);
+  const renders = useRef(0);
   const inView = useInView(ref, { once: true, margin: "-60px" });
 
   useEffect(() => {
@@ -117,7 +120,14 @@ export const Mermaid = ({ chart, caption }: MermaidProps) => {
             },
           });
 
-          const { svg } = await mermaid.render(id, chart.trim());
+          // mermaid.render() first deletes any element carrying the id it is
+          // given. Reusing one id deleted the diagram on screen during a theme
+          // re-render, collapsing the figure until the new SVG landed.
+          renders.current += 1;
+          const { svg } = await mermaid.render(
+            `${id}-${renders.current}`,
+            chart.trim(),
+          );
           return svg;
         });
 
@@ -155,6 +165,7 @@ export const Mermaid = ({ chart, caption }: MermaidProps) => {
         animate={inView && svg ? { opacity: 1, y: 0 } : { opacity: 0, y: 12 }}
         transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
         className="overflow-x-auto [&_svg]:mx-auto [&_svg]:h-auto"
+        style={height ? { minHeight: height } : undefined}
         // Mermaid output is generated from a literal in this repo, not user
         // input, and mermaid runs with securityLevel: "strict".
         dangerouslySetInnerHTML={{ __html: svg }}

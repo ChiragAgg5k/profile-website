@@ -23,6 +23,7 @@ Streamable HTTP arrived in `2025-03-26` and carried that model onto the network,
 So you pick one: sticky routing, or a shared session store. Same problem, different bill. Every deploy drops live sessions. A crashed replica takes conversations with it. And since the session id tells a gateway nothing about what the request wants, the gateway has to open the JSON body to find out whether it's metering a `tools/list` or a database drop.
 
 <Mermaid
+  height={104}
   chart={`
 flowchart LR
   A["2024-11-05<br/>stdio, one<br/>subprocess"] --> B["2025-03-26<br/>Streamable HTTP<br/>+ OAuth"]

@@ -7,6 +7,7 @@ When Anthropic introduced the Model Context Protocol on November 25, 2024, it go
 Looking at the surface, I wasn't entirely wrong. MCP is JSON-RPC with a schema and a handshake stapled on. What took us sixteen months was everything stapled around it.
 
 <Mermaid
+  height={104}
   chart={`
 flowchart LR
   A["Nov 2024<br/>MCP launches"] --> B["Feb 2025<br/>stdio ships"]
@@ -43,6 +44,7 @@ By the spec, authorization is genuinely optional:
 For a service where one tool call can drop a database, we weren't comfortable treating it as optional. If you use Auth0 or WorkOS, this is a config screen. Appwrite keeps everything in-house, so Matej built the authorization server itself, and I built the resource server plus whatever Cloud was still missing before real clients would work.
 
 <Mermaid
+  height={851}
   chart={`
 sequenceDiagram
   autonumber

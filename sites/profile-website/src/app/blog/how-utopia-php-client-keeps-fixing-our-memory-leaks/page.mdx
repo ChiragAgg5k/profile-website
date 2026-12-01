@@ -74,6 +74,7 @@ We shipped that and moved on, which was the wrong instinct. It fixed the symptom
 `utopia-php/client` is a PSR-18 HTTP client for PHP 8.5. It's about 2,400 lines including both transports, and it doesn't try to be clever:
 
 <Mermaid
+  height={448}
   chart={`
 flowchart TB
   A["your library, typed against<br/>Psr\\Http\\Client\\ClientInterface"] --> B["Utopia\\Client<br/>base URI · default headers · auth · traceparent"]
