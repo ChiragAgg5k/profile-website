@@ -17,8 +17,7 @@
     "agent-markdown": "node scripts/generate-agent-markdown.cjs",
     "rss": "node scripts/generate-rss.cjs",
     "og": "node scripts/generate-og-images.cjs",
-    "share-card": "node scripts/generate-share-card.cjs",
-    "usage": "node scripts/collect-usage.mjs"
+    "share-card": "node scripts/generate-share-card.cjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.9.1",

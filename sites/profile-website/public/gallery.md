@@ -1,5 +1,5 @@
 # Photos | Chirag Aggarwal
 
-Photos from hackathons, meetups and trips I've been part of.
+Hackathons, meetups and one very long flight, in the order they happened.
 
 HTML: https://www.chiragaggarwal.tech/gallery

@@ -146,11 +146,7 @@ function HomePage() {
                 <a href="/blog" className="text-foreground underline">
                   View all posts
                 </a>
-                . Agent usage is on{" "}
-                <a href="/trends" className="text-foreground underline">
-                  trends
-                </a>
-                ; MCP, Appwrite, and machine-readable files are on{" "}
+                . MCP, Appwrite, and machine-readable files are on{" "}
                 <a href="/developers" className="text-foreground underline">
                   developer resources
                 </a>

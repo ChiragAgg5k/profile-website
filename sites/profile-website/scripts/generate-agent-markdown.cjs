@@ -57,7 +57,6 @@ I build backend systems with open-source technologies and write about platform e
 - [Chirag Aggarwal developer resources](${siteUrl}/developers)
 - [Resume](${siteUrl}/resume)
 - [Blog](${siteUrl}/blog)
-- [Trends](${siteUrl}/trends)
 - [llms.txt](${siteUrl}/llms.txt)
 - [Sitemap](${siteUrl}/sitemap.xml)
 - [RSS](${siteUrl}/feed.xml)
@@ -159,20 +158,10 @@ PHP, TypeScript, Node.js, Python, Postgres, Docker, Kubernetes, Appwrite, and Go
   );
 
   write(
-    "public/trends.md",
-    `# My agentic trends | Chirag Aggarwal
-
-API-rate token usage across Claude Code, Codex, and other coding agents I run locally.
-
-HTML: ${siteUrl}/trends
-`,
-  );
-
-  write(
     "public/gallery.md",
     `# Photos | Chirag Aggarwal
 
-Photos from hackathons, meetups and trips I've been part of.
+Hackathons, meetups and one very long flight, in the order they happened.
 
 HTML: ${siteUrl}/gallery
 `,

@@ -49,17 +49,6 @@
       "destination": "/resume.md"
     },
     {
-      "source": "/trends",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "text/markdown"
-        }
-      ],
-      "destination": "/trends.md"
-    },
-    {
       "source": "/gallery",
       "has": [
         {
@@ -121,15 +110,6 @@
     },
     {
       "source": "/resume",
-      "headers": [
-        {
-          "key": "Vary",
-          "value": "Accept, Accept-Encoding"
-        }
-      ]
-    },
-    {
-      "source": "/trends",
       "headers": [
         {
           "key": "Vary",

@@ -13,7 +13,6 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as DevelopersRouteImport } from './routes/developers'
 import { Route as GalleryRouteImport } from './routes/gallery'
 import { Route as ResumeRouteImport } from './routes/resume'
-import { Route as TrendsRouteImport } from './routes/trends'
 import { Route as BlogIndexRouteImport } from './routes/blog/index'
 import { Route as BlogSlugRouteImport } from './routes/blog/$slug'
 
@@ -37,11 +36,6 @@ const ResumeRoute = ResumeRouteImport.update({
   path: '/resume',
   getParentRoute: () => rootRouteImport,
 } as any)
-const TrendsRoute = TrendsRouteImport.update({
-  id: '/trends',
-  path: '/trends',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const BlogIndexRoute = BlogIndexRouteImport.update({
   id: '/blog/',
   path: '/blog/',
@@ -58,7 +52,6 @@ export interface FileRoutesByFullPath {
   '/developers': typeof DevelopersRoute
   '/gallery': typeof GalleryRoute
   '/resume': typeof ResumeRoute
-  '/trends': typeof TrendsRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/blog/': typeof BlogIndexRoute
 }
@@ -67,7 +60,6 @@ export interface FileRoutesByTo {
   '/developers': typeof DevelopersRoute
   '/gallery': typeof GalleryRoute
   '/resume': typeof ResumeRoute
-  '/trends': typeof TrendsRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/blog': typeof BlogIndexRoute
 }
@@ -77,36 +69,21 @@ export interface FileRoutesById {
   '/developers': typeof DevelopersRoute
   '/gallery': typeof GalleryRoute
   '/resume': typeof ResumeRoute
-  '/trends': typeof TrendsRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/blog/': typeof BlogIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
-    | '/'
-    | '/developers'
-    | '/gallery'
-    | '/resume'
-    | '/trends'
-    | '/blog/$slug'
-    | '/blog/'
+    '/' | '/developers' | '/gallery' | '/resume' | '/blog/$slug' | '/blog/'
   fileRoutesByTo: FileRoutesByTo
-  to:
-    | '/'
-    | '/developers'
-    | '/gallery'
-    | '/resume'
-    | '/trends'
-    | '/blog/$slug'
-    | '/blog'
+  to: '/' | '/developers' | '/gallery' | '/resume' | '/blog/$slug' | '/blog'
   id:
     | '__root__'
     | '/'
     | '/developers'
     | '/gallery'
     | '/resume'
-    | '/trends'
     | '/blog/$slug'
     | '/blog/'
   fileRoutesById: FileRoutesById
@@ -116,7 +93,6 @@ export interface RootRouteChildren {
   DevelopersRoute: typeof DevelopersRoute
   GalleryRoute: typeof GalleryRoute
   ResumeRoute: typeof ResumeRoute
-  TrendsRoute: typeof TrendsRoute
   BlogSlugRoute: typeof BlogSlugRoute
   BlogIndexRoute: typeof BlogIndexRoute
 }
@@ -151,13 +127,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ResumeRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/trends': {
-      id: '/trends'
-      path: '/trends'
-      fullPath: '/trends'
-      preLoaderRoute: typeof TrendsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/blog/': {
       id: '/blog/'
       path: '/blog'
@@ -180,7 +149,6 @@ const rootRouteChildren: RootRouteChildren = {
   DevelopersRoute: DevelopersRoute,
   GalleryRoute: GalleryRoute,
   ResumeRoute: ResumeRoute,
-  TrendsRoute: TrendsRoute,
   BlogSlugRoute: BlogSlugRoute,
   BlogIndexRoute: BlogIndexRoute,
 }

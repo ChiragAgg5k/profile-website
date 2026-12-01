@@ -1,5 +1,5 @@
 import { Icons } from "@/components/icons";
-import { FileText, HomeIcon, NotebookIcon, TrendingUp } from "lucide-react";
+import { FileText, HomeIcon, NotebookIcon } from "lucide-react";
 import { DiPostgresql } from "react-icons/di";
 import { FaDocker, FaNodeJs, FaPhp, FaPython } from "react-icons/fa";
 import { SiAppwrite, SiGo, SiKubernetes } from "react-icons/si";
@@ -13,7 +13,7 @@ export const DATA = {
   description:
     "Platform Engineer at Appwrite, building cool solutions with open source technologies.",
   summary:
-    "I am Chirag Aggarwal, a **Platform Engineer** at Appwrite and an MSc Software Engineering student at the University of Limerick, based in Ireland. I build scalable, robust backend systems with open-source technologies and also enjoy working on the frontend when a project calls for it. I write about platform engineering, system architecture, and the tools I use day to day — latest articles on the [blog](/blog), usage data on [trends](/trends), and [developer resources](/developers) for agents.",
+    "I am Chirag Aggarwal, a **Platform Engineer** at Appwrite and an MSc Software Engineering student at the University of Limerick, based in Ireland. I build scalable, robust backend systems with open-source technologies and also enjoy working on the frontend when a project calls for it. I write about platform engineering, system architecture, and the tools I use day to day — latest articles on the [blog](/blog) and [developer resources](/developers) for agents.",
   // Plain-text, ~155 char summary used for meta/OpenGraph descriptions.
   // Keep it free of Markdown so it renders cleanly in search results.
   seoDescription:
@@ -63,7 +63,6 @@ export const DATA = {
     { href: "/", icon: HomeIcon, label: "Home" },
     { href: "/blog", icon: NotebookIcon, label: "Blog" },
     { href: "/resume", icon: FileText, label: "Resume" },
-    { href: "/trends", icon: TrendingUp, label: "Trends" },
   ],
   contact: {
     email: "chiragaggarwal5k@gmail.com",
@@ -369,13 +368,15 @@ export const DATA = {
   ],
   achievements: [
     {
-      title: "MongoDB Hackathon",
+      title: "MongoDB Student Builder Day Hackathon",
       dates: "2026",
-      location: "Dublin",
+      location: "Baseline, Dublin",
+      description:
+        "One of 50 participants picked from nearly 1,000 applicants. Part of Dublin AI Week, hosted at Baseline's office and organised with Give(a)Go.",
       image: "/achievements/mongodb-hackathon-dublin.jpeg",
     },
     {
-      title: "Meetup at The Big Chill Cakery",
+      title: "Appwrite Meetup at Big Chill Bakery",
       dates: "August 2026",
       location: "Delhi NCR",
       image: "/achievements/big-chill-meetup.jpeg",
@@ -405,16 +406,16 @@ export const DATA = {
       image: "/achievements/hackwithdelhi.jpeg",
     },
     {
-      title: "HackCBS",
-      dates: "November 2023",
-      location: "Shaheed Sukhdev College of Business Studies",
-      image: "/achievements/hackcbs.jpeg",
-    },
-    {
       title: "Luminous TechnoX Hackathon",
       dates: "December 2023",
       location: "Taj City Center, Gurugram",
       image: "/achievements/luminous.jpg",
+    },
+    {
+      title: "HackCBS",
+      dates: "November 2023",
+      location: "Shaheed Sukhdev College of Business Studies",
+      image: "/achievements/hackcbs.jpeg",
     },
   ],
 } as const;

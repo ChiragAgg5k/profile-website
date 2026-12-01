@@ -92,12 +92,6 @@ const generateSitemap = () => {
         priority: "0.8",
       }),
       urlEntry({
-        loc: `${siteUrl}/trends`,
-        lastmod: today,
-        changefreq: "weekly",
-        priority: "0.7",
-      }),
-      urlEntry({
         loc: `${siteUrl}/gallery`,
         lastmod: today,
         changefreq: "monthly",
@@ -123,7 +117,7 @@ ${entries.join("\n")}
     fs.writeFileSync(outputPath, xml, "utf8");
 
     console.log(
-      `✅ Generated sitemap.xml with ${entries.length} URLs (1 home, 1 blog index, 1 developers, 1 resume, 1 trends, 1 gallery, ${posts.length} posts)`,
+      `✅ Generated sitemap.xml with ${entries.length} URLs (1 home, 1 blog index, 1 developers, 1 resume, 1 gallery, ${posts.length} posts)`,
     );
     console.log(`📍 Location: ${outputPath}\n`);
   } catch (error) {

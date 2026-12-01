@@ -3164,7 +3164,7 @@ It's a less interesting protocol than the one that launched in 2024. I think tha
 
 Seven months, $28,335, across five agent harnesses. For a lot of people running agents right now that's a heavy week.
 
-I publish that number on [/trends](/trends) and it updates itself, so I've had a while to look at it. What I expected to find was a story about cost. What's actually in the data is a story about scheduling, and the number that tells it is this one: **0.7% of my agent's tool calls happened between midnight and six in the morning.**
+I tracked that number on my site for months, so I've had a while to look at it. What I expected to find was a story about cost. What's actually in the data is a story about scheduling, and the number that tells it is this one: **0.7% of my agent's tool calls happened between midnight and six in the morning.**
 
 Claude Code and Codex arrive at 0.7% independently. Different vendors, different session formats, 1,432 sessions between them, and I only noticed the match because I ran the same script twice and thought I'd double-counted.
 
