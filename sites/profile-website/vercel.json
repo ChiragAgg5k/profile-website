@@ -60,6 +60,17 @@
       "destination": "/trends.md"
     },
     {
+      "source": "/gallery",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "text/markdown"
+        }
+      ],
+      "destination": "/gallery.md"
+    },
+    {
       "source": "/blog/:slug",
       "has": [
         {
@@ -119,6 +130,15 @@
     },
     {
       "source": "/trends",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept, Accept-Encoding"
+        }
+      ]
+    },
+    {
+      "source": "/gallery",
       "headers": [
         {
           "key": "Vary",

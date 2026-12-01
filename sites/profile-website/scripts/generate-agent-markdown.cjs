@@ -169,6 +169,16 @@ HTML: ${siteUrl}/trends
   );
 
   write(
+    "public/gallery.md",
+    `# Photos | Chirag Aggarwal
+
+Photos from hackathons, meetups and trips I've been part of.
+
+HTML: ${siteUrl}/gallery
+`,
+  );
+
+  write(
     "public/404.md",
     `# Page not found
 

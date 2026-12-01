@@ -23,6 +23,7 @@ const PAGE_MARKDOWN_ASSETS: Record<string, string> = {
   "/developers": "/developers.md",
   "/resume": "/resume.md",
   "/trends": "/trends.md",
+  "/gallery": "/gallery.md",
 };
 
 export function normalizePathname(pathname: string): string {
