@@ -12,6 +12,9 @@ type BlogFigureProps = {
   framed?: boolean;
   /** Caps the rendered width in pixels and centers the figure. */
   width?: number;
+  /** Set at build time by vite-plugins/image-dimensions to reserve space. */
+  intrinsicWidth?: string;
+  intrinsicHeight?: string;
 };
 
 export const BlogFigure = ({
@@ -20,6 +23,8 @@ export const BlogFigure = ({
   caption,
   framed = true,
   width,
+  intrinsicWidth,
+  intrinsicHeight,
 }: BlogFigureProps) => {
   const ref = useRef<HTMLElement>(null);
   const inView = useInView(ref, { once: true, margin: "-60px" });
@@ -40,7 +45,14 @@ export const BlogFigure = ({
             : ""
         }
       >
-        <img src={src} alt={alt} loading="lazy" className="w-full" />
+        <img
+          src={src}
+          alt={alt}
+          width={intrinsicWidth}
+          height={intrinsicHeight}
+          loading="lazy"
+          className="h-auto w-full"
+        />
       </motion.div>
       {caption ? <Caption>{caption}</Caption> : null}
     </figure>

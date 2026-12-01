@@ -6,6 +6,7 @@ import react from "@vitejs/plugin-react";
 import mdx from "@mdx-js/rollup";
 import remarkGfm from "remark-gfm";
 import { agentMarkdownPlugin } from "./vite-plugins/agent-markdown";
+import { rehypeImageDimensions } from "./vite-plugins/image-dimensions";
 import { setDefaultAutoSelectFamilyAttemptTimeout } from "node:net";
 
 // Prerender fetches pages from a server in this same process. While a heavy
@@ -34,6 +35,7 @@ export default defineConfig({
       const plugin = mdx({
         providerImportSource: "@mdx-js/react",
         remarkPlugins: [remarkGfm],
+        rehypePlugins: [rehypeImageDimensions],
       }) as unknown as Plugin;
 
       plugin.enforce = "pre";

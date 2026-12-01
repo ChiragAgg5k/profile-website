@@ -71,9 +71,6 @@ const CustomImage = ({ alt = "", ...props }: ComponentProps<"img">) => {
     <span className="my-6 w-full overflow-hidden relative block">
       <img
         alt={alt}
-        width={0}
-        height={0}
-        sizes="100vw"
         className="w-full h-auto object-contain rounded-lg max-h-[500px] my-4 bg-transparent"
         loading="lazy"
         {...props}
