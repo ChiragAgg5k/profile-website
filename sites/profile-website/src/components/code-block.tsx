@@ -76,26 +76,21 @@ const CodeBlock = (props: ComponentProps<"pre">) => {
     });
   };
 
-  // Plain markup until the grammars land — returning null here dropped every
-  // block from the prerendered HTML.
-  if (!mounted) {
-    return (
-      <div className="relative group rounded-lg overflow-hidden my-6 border border-border">
-        <pre className="py-4 overflow-x-auto bg-background text-xs sm:text-sm">
-          {/* globals.css forces !px-0 on pre, so pad the inner element. */}
-          <code className={`language-${language} block px-4`}>{codeText}</code>
-        </pre>
-      </div>
-    );
-  }
-
   return (
     <div className="relative group rounded-lg overflow-hidden my-6 border border-border">
-      <Highlight theme={prismTheme} code={codeText} language={language}>
+      {/* Until the grammars land, tokenize as plain text and leave the theme
+          colors off (the theme isn't resolved yet either). The markup stays
+          line-for-line identical, so highlighting only recolors and never
+          resizes the block. */}
+      <Highlight
+        theme={prismTheme}
+        code={codeText}
+        language={mounted ? language : ("plain" as Language)}
+      >
         {({ className, style, tokens, getLineProps, getTokenProps }) => (
           <pre
             className={`${className} py-4 overflow-x-auto bg-background text-xs sm:text-sm`}
-            style={style}
+            style={mounted ? style : undefined}
           >
             {tokens
               .filter(
@@ -120,11 +115,18 @@ const CodeBlock = (props: ComponentProps<"pre">) => {
                     key={i}
                     className={`${lineClassName ?? ""} px-4`}
                     {...restLineProps}
+                    style={mounted ? restLineProps.style : undefined}
                   >
                     {line.map((token, key) => {
                       const tokenProps = getTokenProps({ token, key });
                       const { key: tokenKey, ...restTokenProps } = tokenProps;
-                      return <span key={key} {...restTokenProps} />;
+                      return (
+                        <span
+                          key={key}
+                          {...restTokenProps}
+                          style={mounted ? restTokenProps.style : undefined}
+                        />
+                      );
                     })}
                   </div>
                 );
@@ -137,7 +139,16 @@ const CodeBlock = (props: ComponentProps<"pre">) => {
         className="absolute top-2 right-2 bg-secondary hover:bg-secondary/80 text-secondary-foreground p-1 rounded text-xs transition-all opacity-0 group-hover:opacity-100 border border-border"
         aria-label="Copy code to clipboard"
       >
-        {copied ? "Copied!" : "Copy"}
+        {/* Both labels share one grid cell, so the button is always as wide
+            as "Copied!" and doesn't grow under the cursor after a click. */}
+        <span className="grid">
+          <span className={`[grid-area:1/1] ${copied ? "invisible" : ""}`}>
+            Copy
+          </span>
+          <span className={`[grid-area:1/1] ${copied ? "" : "invisible"}`}>
+            Copied!
+          </span>
+        </span>
       </button>
     </div>
   );
