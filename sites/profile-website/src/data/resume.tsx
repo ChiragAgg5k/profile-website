@@ -369,6 +369,12 @@ export const DATA = {
   ],
   achievements: [
     {
+      title: "MongoDB Hackathon",
+      dates: "2026",
+      location: "Dublin",
+      image: "/achievements/mongodb-hackathon-dublin.jpeg",
+    },
+    {
       title: "Meetup at The Big Chill Cakery",
       dates: "August 2026",
       location: "Delhi NCR",
