@@ -6,6 +6,12 @@ import react from "@vitejs/plugin-react";
 import mdx from "@mdx-js/rollup";
 import remarkGfm from "remark-gfm";
 import { agentMarkdownPlugin } from "./vite-plugins/agent-markdown";
+import { setDefaultAutoSelectFamilyAttemptTimeout } from "node:net";
+
+// Prerender fetches pages from a server in this same process. While a heavy
+// page renders, the event loop stalls past Node 22's 250 ms dual-stack connect
+// timeout, so the next fetch gives up on ::1 and fails on 127.0.0.1.
+setDefaultAutoSelectFamilyAttemptTimeout(5000);
 
 const assetPathPattern =
   /\/[^/?]+\.(?:avif|css|gif|ico|jpe?g|js|json|map|pdf|png|svg|txt|webmanifest|webp|xml)$/i;
