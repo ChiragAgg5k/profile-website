@@ -135,8 +135,12 @@ function RootDocument({ children }: { children: React.ReactNode }) {
       <body className="min-h-screen bg-background font-sans antialiased max-w-4xl mx-auto py-12 sm:py-24">
         <ThemeProvider attribute="class" defaultTheme="system">
           <TooltipProvider delayDuration={0}>
-            {children}
+            {/* The dock is fixed to the viewport, so its place in the DOM is
+                invisible, but after a long post a slow stream could paint it
+                half-parsed and then re-center it as the rest of the icons
+                arrived. Ahead of the content it always arrives whole. */}
             <Navbar />
+            {children}
           </TooltipProvider>
           <Toaster />
         </ThemeProvider>
